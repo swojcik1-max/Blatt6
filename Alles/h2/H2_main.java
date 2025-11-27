@@ -8,19 +8,15 @@ public class H2_main {
     }
     public static boolean compareArray(int [] a, int [] b) {
         boolean tracker = true;
-        boolean temp = true;
         int i = 0;
         if (a.length == b.length) {
             while (i < a.length) {
-                if (a[i] == b[i]) {
-                    tracker = true;
-                } else if (a[i] != b[i]) {
-                    temp = false;
+                if (a[i] != b[i]) {
+                    tracker = false;
                 }
 
                 i += 1;
             }
-            tracker = temp;
         } else {
             tracker = false;
         }
